@@ -1,0 +1,29 @@
+table {
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid black;
+}
+
+input.cell {
+    width: 45px;
+    height: 45px;
+    text-align: center;
+    font-size: 18px;
+    border: none;
+}
+
+input.cell:focus {
+    outline: none;
+    background-color: #e3f2fd;
+}
+
+/* Thick borders for subgrids */
+.subgrid-right {
+    border-right: 3px solid black;
+}
+
+.subgrid-bottom {
+    border-bottom: 3px solid black;
+}
